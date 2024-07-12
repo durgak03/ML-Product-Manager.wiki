@@ -1,10 +1,13 @@
 Welcome to the ML-Product-Manager wiki!
 
 Question 3.
-Model Evaluation Metrics
+Model Evaluation Metrics to compare the baseline metrics and outcomes.
 ![image](https://github.com/user-attachments/assets/629d1b32-8625-46eb-8b4c-b068307e0f02)
 
 Question 4
+
+![image](https://github.com/user-attachments/assets/51d6cba9-1171-4a71-b599-53256c7f8fb6)
+
 Question 5
 Describe the problematic features you identified and explain how you determined they
 were problematic. You should identify two problematic features by a horizontal
@@ -23,6 +26,10 @@ contrast, 1 in the top right cell, predicted positive but negative, had the word
 ● Outcome (Screenshots below): The model is probably getting confused because the feature and
 is either preceded or succeeded by negative phrase or words such as “issues” or “embarrassed”
 respectively.
+![image](https://github.com/user-attachments/assets/6a30ac93-5468-4a3c-98cf-d7ec4d05dd91)
+![image](https://github.com/user-attachments/assets/e4c04537-82c8-4cf1-ad34-f212b5fbd224)
+![image](https://github.com/user-attachments/assets/592d92b0-d7a4-4356-ace4-673db43b4b2b)
+
 2nd word selection: crystal
 Horizontal Comparison Feature= crystal;
 Absolute Horizontal difference= 0.002
@@ -34,6 +41,8 @@ them.
 ● Outcome (Screenshots below): The model is probably getting confused because the feature and
 is either preceded or succeeded by negative phrase or words such as “declines” or “denying”
 respectively.
+![image](https://github.com/user-attachments/assets/0515aa4c-8dfe-454a-a34e-6c033dee732f)
+![image](https://github.com/user-attachments/assets/53eb31db-4492-4cec-873c-afa8880fed28)
 
 vertical comparision
 1st word selection: emotional
@@ -47,7 +56,9 @@ The frequency=5
 ● Outcome (Screenshots below): The model is probably getting confused because the feature and
 is either preceded or succeeded by negative phrase or words such as “wrench”or “Salt” or
 “emotional” respectively.
-●
+![image](https://github.com/user-attachments/assets/9a838824-62ce-4e65-a12c-46191cd422e5)
+![image](https://github.com/user-attachments/assets/e0d990c3-c0e2-46e2-b607-44bc9f201b5e)
+
 2nd word selection: loving
 Horizontal Comparison Feature= loving;
 Absolute Horizontal difference= 0.002
@@ -58,6 +69,8 @@ contrast, 0 in the top right cell, predicted positive but negative, had the word
 ● Outcome (Screenshots below): The model is probably getting confused because the feature and
 is either preceded or succeeded by negative phrase or words such as “fierce” or “not”
 respectively.
+![image](https://github.com/user-attachments/assets/d2c41038-44a7-4213-a29f-797536436670)
+![image](https://github.com/user-attachments/assets/e0242536-101a-44b8-899a-5003e2b54b3a)
 
 Question 6
 Based on what you learned from the error analysis, come up with some ideas for new features
@@ -98,10 +111,16 @@ final.arff. —- Provided as attachment
 - Record the new performance values (Accuracy and Kappa). — available below
 When we did with just bigrams, our accuracy dropped to 0.5951 from 0.7217
 (Screenshot below)
+![image](https://github.com/user-attachments/assets/7d54dd47-75be-4a71-aac7-cdb334e55dbb)
+
 When we did with did both bigram and trigram, our accuracy increased to 0.8633
 (Screenshot below)
+![image](https://github.com/user-attachments/assets/3f3b2211-2a1e-4b00-9989-de15978af192)
+
 8. 2 tasks
 Test whether the performance difference is statistically significant.
+![image](https://github.com/user-attachments/assets/f4f4730f-248a-49a3-be96-b0c9c5672210)
+
 Try to determine (and describe) the kinds of instances on which the two models perform
 differently.
 There is no much difference between baseline and competing model when it is “RED”
